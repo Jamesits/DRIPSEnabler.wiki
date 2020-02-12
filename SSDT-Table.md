@@ -28,7 +28,7 @@ There are a few things that you need to check to make sure your SSDT is correct.
 
 ## Boot Windows
 
-The very first step is to get Windows to boot. If Windows resets itself during boot animation, your SSDT is probably wrong. (Next boot Windows might ask you if you want to reset the system; you can ignore it and click "turn off").
+The very first step is to get Windows to boot. If Windows resets itself during boot animation, your SSDT is probably wrong. (On next boot Windows might ask you if you want to reset the system; you can ignore it and click "turn off").
 
 ## Interl PEP device
 
