@@ -21,6 +21,7 @@ Resources:
 * [ACPI Source Language reference](https://acpica.org/sites/acpica/files/asl_tutorial_v20190625.pdf)
 * [FreeBSD Wiki](https://wiki.freebsd.org/Laptops) have a lot ACPI table dumps for different devices; you can find one with the same generation CPU of your hardware to start with
 * [rweverything](http://rweverything.com/) let you view and dump ACPI tables easily under Windows
+* [Directed power management for PCIe devices](https://docs.microsoft.com/en-us/windows-hardware/design/device-experiences/prepare-hardware-for-modern-standby#powering-down-the-devices-outside-the-soc): Information on PCIe devices
 
 # Debugging / Verification
 
