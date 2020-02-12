@@ -2,6 +2,8 @@ SSDT table defines the hardware topology of your computer.
 
 # Write Your Own SSDT
 
+Most times you only need to change the devices' name and their quantities depending on what you have on your computer.
+
 If you are using Windows, you can find the device name of a device in `devmgmt.msc` -> device properties -> Details -> BIOS device name. Under macOS, use `/usr/sbin/ioreg`. You can also look up device names in ACPI SSDT/DSDT tables. Full name is not always needed; for example my SSD's full device name is `\\_SB.PCI0.RP06.SSD0`; only `\\_SB.PCI0.RP06` is needed in SSDT.
 
 For `DEVY` section, you need to find the device name of the following devices:
