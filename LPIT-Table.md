@@ -1,3 +1,9 @@
+LPIT Table describes whether a power level is available to this platform, and how to transit to that power level. It would only work when S0ix flag in FADT is set. If your firmware have S0ix disabled, try [S0ixEnabler](https://github.com/Jamesits/S0ixEnabler).
+
+# Acquire an LPIT Table
+
+There are some dumps [in the main repo](https://github.com/Jamesits/DRIPSEnabler/tree/master/tables). You can also try to dump an LPIT table from another device of the same CPU generation with LPIT in firmware. 
+
 Here's a LPIT table for Haswell & Skylake CPUs from Ben Wang:
 
 ```c
@@ -14,3 +20,7 @@ unsigned char gSklLpitTableData[] = {
     0x00, 0x00, 0x00, 0x00
 };
 ```
+
+# Write Your Own LPIT Table
+
+Good luck. Here's the documentation: [INTEL ACPI LOW POWER S0 IDLE](https://uefi.org/sites/default/files/resources/Intel_ACPI_Low_Power_S0_Idle.pdf)
