@@ -1,6 +1,9 @@
 This page is under research.
 
-DRIPS is short for Deepest Runtime Idle Platform State. [DRIPS state characteristics](https://docs.microsoft.com/en-us/windows-hardware/design/device-experiences/prepare-hardware-for-modern-standby#powering-down-the-soc)
+Terms: 
+
+* DRIPS is short for Deepest Runtime Idle Platform State. See: [DRIPS state characteristics](https://docs.microsoft.com/en-us/windows-hardware/design/device-experiences/prepare-hardware-for-modern-standby#powering-down-the-soc)
+* DDRIPS is short for [Directed Deepest Runtime Idle Platform State](https://docs.microsoft.com/en-us/windows-hardware/design/device-experiences/directed-power-management).
 
 [Modern Standby - Key concepts overview](https://docs.microsoft.com/en-us/windows-hardware/design/device-experiences/functional-overview-summary)
 
