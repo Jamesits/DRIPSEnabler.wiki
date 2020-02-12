@@ -1,4 +1,4 @@
-SSDT table defines the hardware topology of your computer. Your firmware typically comes with one or more SSDTs, which have already defined your CPU, PCIe devices, disks, USB controllers, etc. To make DRIPS work, you need to insert one more SSDT containing the definition of the Intel PEP device. The PEP device also need some configuration because it manages the power state of other components, these configuration also resides in the SSDT. 
+SSDT table defines the hardware topology of your computer. Your firmware typically comes with one or more SSDTs, which have already defined your CPU, PCIe devices, disks, USB controllers, etc. To make DRIPS work, you need to insert one more SSDT containing the definition of the Intel PEP device. The PEP device also need some configuration because it manages the power state of other components, these configuration also resides in the SSDT. Your final goal is to implement [Microsoft's platform requirements for modern standby](https://docs.microsoft.com/en-us/windows-hardware/design/device-experiences/platform-design-for-modern-standby#platform-requirements-for-modern-standby).
 
 # Write Your Own SSDT
 
