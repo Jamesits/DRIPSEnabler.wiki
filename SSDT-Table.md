@@ -41,3 +41,4 @@ Manually put your computer into sleep for at least 10 minutes. Then generate a s
 Find the last few entries with a title `System Power State: Modern Standby`. If DRIPS is available, there will be a `DRIPS Histogram` followed by some diagnostic data.
 
 * `Unregistered Device`: remove them from SSDT hardware definition; they are not needed or cannot be power managed
+* Unable to sleep: See [Modern standby SleepStudy common problem examples](https://docs.microsoft.com/en-us/windows-hardware/design/device-experiences/modern-standby-sleepstudy-common-problem-examples) and [Prepare software for modern standby](https://docs.microsoft.com/en-us/windows-hardware/design/device-experiences/prepare-software-for-modern-standby)
