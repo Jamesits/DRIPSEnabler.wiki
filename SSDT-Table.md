@@ -1,0 +1,1 @@
+SSDT table defines the hardware topology of your computer.
