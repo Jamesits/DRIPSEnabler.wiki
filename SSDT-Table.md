@@ -1,5 +1,25 @@
 SSDT table defines the hardware topology of your computer.
 
+# Write Your Own SSDT
+
+If you are using Windows, you can find the device name of a device in `devmgmt.msc` -> device properties -> Details -> BIOS device name. Under macOS, use `/usr/sbin/ioreg`. You can also look up device names in ACPI SSDT/DSDT tables. Full name is not always needed; for example my SSD's full device name is `\\_SB.PCI0.RP06.SSD0`; only `\\_SB.PCI0.RP06` is needed in SSDT.
+
+For `DEVY` section, you need to find the device name of the following devices:
+* Every of your non-HT CPU cores
+* GPU
+* USB controller (might not needed)
+* HDD/SSD
+* WiFi, Camera and other PCIe connected devices
+
+For `BCCD` section, you need to define your system disk device.
+
+Other parts usually work without any changes.
+
+Resources:
+* [ACPI Source Language reference](https://acpica.org/sites/acpica/files/asl_tutorial_v20190625.pdf)
+* [FreeBSD Wiki](https://wiki.freebsd.org/Laptops) have a lot ACPI table dumps for different devices; you can find one with the same generation CPU of your hardware to start with
+* [rweverything](http://rweverything.com/) let you view and dump ACPI tables easily under Windows
+
 # Debugging / Verification
 
 There are a few things that you need to check to make sure your SSDT is correct.
