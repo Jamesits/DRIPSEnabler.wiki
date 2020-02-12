@@ -1,4 +1,4 @@
-LPIT Table describes whether a power level is available to this platform, and how to transit to that power level. It would only work when S0ix flag in FADT is set. If your firmware have S0ix disabled, try [S0ixEnabler](https://github.com/Jamesits/S0ixEnabler).
+LPIT Table describes whether a power level is available to this platform, and how to transit to that power level. It would only work when S0ix flag in FADT is set. If your firmware have S0ix disabled, try [S0ixEnabler](https://github.com/Jamesits/S0ixEnabler) before using this.
 
 # Acquire an LPIT Table
 
