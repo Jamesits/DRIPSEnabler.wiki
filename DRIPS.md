@@ -14,3 +14,8 @@ Implemented using mwait.
 # Hardware DRIPS
 
 Power state C10.
+
+Max C-state:
+* 4th gen: C7
+* 6th gen: C8
+* 7th gen: C10
