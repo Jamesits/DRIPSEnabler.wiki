@@ -36,3 +36,5 @@ The very first step is to get Windows to boot. If Windows resets itself during b
 In Device Manager (`devmgmt.msc`), check if `Intel(R) Power Engine Plug-in` shows up in `System devices` catagory. This is the first sign your SSDT is working.
 
 ## SleepStudy
+
+See [SleepStudy](https://github.com/Jamesits/DRIPSEnabler/wiki/SleepStudy).
