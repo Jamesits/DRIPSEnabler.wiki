@@ -35,11 +35,4 @@ The very first step is to get Windows to boot. If Windows resets itself during b
 
 In Device Manager (`devmgmt.msc`), check if `Intel(R) Power Engine Plug-in` shows up in `System devices` catagory. This is the first sign your SSDT is working.
 
-## Windows Sleep Study Report
-
-Manually put your computer into sleep for at least 10 minutes. Then generate a sleep report using `powercfg /sleepstudy` and view at `C:\Windows\system32\sleepstudy-report.html`.
-
-Find the last few entries with a title `System Power State: Modern Standby`. If DRIPS is available, there will be a `DRIPS Histogram` followed by some diagnostic data.
-
-* `Unregistered Device`: remove them from SSDT hardware definition; they are not needed or cannot be power managed
-* Unable to sleep: See [Modern standby SleepStudy common problem examples](https://docs.microsoft.com/en-us/windows-hardware/design/device-experiences/modern-standby-sleepstudy-common-problem-examples) and [Prepare software for modern standby](https://docs.microsoft.com/en-us/windows-hardware/design/device-experiences/prepare-software-for-modern-standby)
+## SleepStudy
