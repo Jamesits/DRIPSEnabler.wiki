@@ -22,7 +22,10 @@ You have a typo, these devices don't exist on your system, or they cannot be pow
 
 ## Unable to sleep
 
-See [Modern standby SleepStudy common problem examples](https://docs.microsoft.com/en-us/windows-hardware/design/device-experiences/modern-standby-sleepstudy-common-problem-examples) and [Prepare software for modern standby](https://docs.microsoft.com/en-us/windows-hardware/design/device-experiences/prepare-software-for-modern-standby)
+See: 
+
+* [Modern standby SleepStudy common problem examples](https://docs.microsoft.com/en-us/windows-hardware/design/device-experiences/modern-standby-sleepstudy-common-problem-examples)
+* [Prepare software for modern standby](https://docs.microsoft.com/en-us/windows-hardware/design/device-experiences/prepare-software-for-modern-standby)
 
 ## Red "Top Offenders" or "Activators"
 
@@ -45,5 +48,11 @@ Name(DEVY, Package()
 
 ![](assets/sleepstudy_top_offenders_dhcp.png)
 
-* If you have virtual network interfaces (VMWare VMnetN, etc.) and they are show as connected, no IP configured and no DHCP leases acquired, this can happen. Allocate static IPs for them, disable IP stacks or simply disable them.
+* If you have virtual network interfaces (VMWare VMnetN, etc.) and they are shown as connected, no IP configured and no DHCP leases acquired, this can happen. Allocate static IPs for them, disable IP stacks or simply disable them.
 * Your NIC might not have DHCP offload capabilities.
+
+### Others
+
+See:
+
+* [Activators](https://docs.microsoft.com/en-us/windows-hardware/design/device-experiences/activators)
