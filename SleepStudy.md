@@ -24,7 +24,7 @@ You have a typo, these devices don't exist on your system, or they cannot be pow
 
 See: 
 
-* [Modern standby SleepStudy common problem examples](https://docs.microsoft.com/en-us/windows-hardware/design/device-experiences/modern-standby-sleepstudy-common-problem-examples)
+* [Platform requirements for modern standby](https://docs.microsoft.com/en-us/windows-hardware/design/device-experiences/platform-design-for-modern-standby#platform-requirements-for-modern-standby)
 * [Prepare software for modern standby](https://docs.microsoft.com/en-us/windows-hardware/design/device-experiences/prepare-software-for-modern-standby)
 
 ## Red "Top Offenders" or "Activators"
@@ -56,3 +56,4 @@ Name(DEVY, Package()
 See:
 
 * [Activators](https://docs.microsoft.com/en-us/windows-hardware/design/device-experiences/activators)
+* [Modern standby SleepStudy common problem examples](https://docs.microsoft.com/en-us/windows-hardware/design/device-experiences/modern-standby-sleepstudy-common-problem-examples)
