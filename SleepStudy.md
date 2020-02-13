@@ -8,8 +8,9 @@ Find the last few entries with a title `System Power State: Modern Standby`. If 
 
 ## Unregistered Device
 
-remove them from SSDT hardware definition; they are not needed or cannot be power managed.
+![](assets/sleepstudy_unregistered_devices.png)
 
+You have a typo, these devices don't exist on your system, or they cannot be power managed individually. Remove them from SSDT table.
 
 ## Unable to sleep
 
@@ -17,7 +18,24 @@ See [Modern standby SleepStudy common problem examples](https://docs.microsoft.c
 
 ## Red "Top Offenders" or "Activators"
 
+### PCI Express Root Port
+
+![](assets/sleepstudy_top_offenders_pcie.png)
+
+If the devices under that root port is not important (for example, a webcam), you can shut that port off during sleep by setting the 2nd argument in the `DEVY` definition of that port to 0.
+
+```
+Name(DEVY, Package()
+{
+    // ...
+    Package() {"\\_SB.PCI0.RP02", 0x0, /* ... */ }
+    // ...
+}
+```
+
 ### DHCP
+
+![](assets/sleepstudy_top_offenders_dhcp.png)
 
 * If you have virtual network interfaces (VMWare VnetN, etc.) and they are active, no IP configured and no DHCP, this can happen. Allocate static IPs for them or disable them.
 * Your NIC might not have DHCP offload capabilities.
