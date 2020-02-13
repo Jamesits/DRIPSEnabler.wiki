@@ -45,5 +45,5 @@ Name(DEVY, Package()
 
 ![](assets/sleepstudy_top_offenders_dhcp.png)
 
-* If you have virtual network interfaces (VMWare VnetN, etc.) and they are active, no IP configured and no DHCP, this can happen. Allocate static IPs for them or disable them.
+* If you have virtual network interfaces (VMWare VMnetN, etc.) and they are show as connected, no IP configured and no DHCP leases acquired, this can happen. Allocate static IPs for them, disable IP stacks or simply disable them.
 * Your NIC might not have DHCP offload capabilities.
