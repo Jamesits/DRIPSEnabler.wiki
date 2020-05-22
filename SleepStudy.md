@@ -1,6 +1,6 @@
 # Windows Sleep Study Report
 
-Manually put your computer into sleep for at least 10 minutes. Then generate a sleep report using `powercfg /sleepstudy` and view at `C:\Windows\system32\sleepstudy-report.html`.
+Manually put your computer into sleep for at least 10 minutes. Then generate a sleep report using `powercfg /sleepstudy` and view at `sleepstudy-report.html`.
 
 Find the last few entries with a title `System Power State: Modern Standby`. If DRIPS is available, there will be a `DRIPS Histogram` followed by some diagnostic data.
 
@@ -8,7 +8,7 @@ Find the last few entries with a title `System Power State: Modern Standby`. If 
 
 ![](assets/sleepstudy_s0ix_types.png)
 
-If your computer is S0ix enabled and enters S0ix mode successfully, `STATE` will be `Modern Standby`. The entry's color will be either read, yellow, green or grey depending on how fast the battery is drained. (Grey means charging.) 
+If your computer is S0ix enabled and enters S0ix mode successfully, `STATE` will be `Modern Standby`. The entry's color will be either red, yellow, green or grey depending on how fast the battery is drained. (Grey means charging.) 
 
 If DRIPS is enabled, `% LOW POWER STATE TIME` will have 2 columns (`SW` and `HW`) instead of one (`SW` only). Both cases are shown on the screenshot above. Differences between `SW` and `HW` see [DRIPS](https://github.com/Jamesits/DRIPSEnabler/wiki/DRIPS).
 
