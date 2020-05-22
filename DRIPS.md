@@ -15,6 +15,7 @@ Implemented using mwait.
 
 Power state C10.
 
+!!! wrong info below !!!
 Max C-state:
 * 4th gen: C7
 * 6th gen: C8
